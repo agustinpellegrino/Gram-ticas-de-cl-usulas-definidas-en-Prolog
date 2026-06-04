@@ -1,0 +1,1 @@
+# Gram-ticas-de-cl-usulas-definidas-en-Prolog
